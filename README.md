@@ -1,4 +1,4 @@
-# Hi, I'm Viral Shah 👋
+# Hi, I'm Veeral Shah 👋
 
 **Senior Solutions Engineer · Forward Deployed Engineer · AI Agents · GRC & Third-Party Risk**
 
